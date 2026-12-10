@@ -31,6 +31,7 @@ A curated list of awesome macOS open source applications for macOS. This list co
 - [LumaView](https://github.com/ixiehao/LumaView) - Native macOS image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs.
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native macOS front end for batch video conversion, trimming, cropping, rotation, and merging; requires FFmpeg and ffprobe.
 - [ShotMap](https://github.com/ixiehao/ShotMap) - Native macOS app for turning videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
+* [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation using target grids and Vim-style movement (experimental macOS support).
 
 ## Essentials
 
