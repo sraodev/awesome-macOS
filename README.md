@@ -14,6 +14,7 @@ A curated list of awesome macOS open source applications for macOS. This list co
 
 * [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS menu bar productivity HUD with calendar, timer, and notes.
 * [Tape](https://github.com/Yvsleyen00941/Tape) - Native macOS stock ticker in the unused corner space beside the Dock.
+* [Skyrocket](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) - Floating Mac window for stock prices, an intraday chart, and target-price alerts. It does not connect to a broker.
 * [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native markdown editor and reader for macOS.
 * [Visual Studio Code](https://code.visualstudio.com) - Visual Studio Code is a lightweight but powerful source code editor which runs on your macOS.
 - [Atom](https://atom.io) - A hackable text editor for the 21st Century.
