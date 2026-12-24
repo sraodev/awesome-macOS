@@ -32,6 +32,7 @@ A curated list of awesome macOS open source applications for macOS. This list co
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native macOS front end for batch video conversion, trimming, cropping, rotation, and merging; requires FFmpeg and ffprobe.
 - [ShotMap](https://github.com/ixiehao/ShotMap) - Native macOS app for turning videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint.
+- [TripleClick](https://github.com/wilu222/tripleclick) - Free, open-source macOS menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.
 
 ## Essentials
 
