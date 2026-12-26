@@ -34,6 +34,8 @@ A curated list of awesome macOS open source applications for macOS. This list co
 - [ShotMap](https://github.com/ixiehao/ShotMap) - Native macOS app for turning videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint.
 - [TripleClick](https://github.com/wilu222/tripleclick) - Free, open-source macOS menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.
+- [AudioSmith](https://actnow.dev/audiosmith) - Free, open-source (AGPL-3.0) voice studio for Apple silicon Macs: text to speech, voice cloning, audiobooks, dubbing and transcription with models that run offline. [Source](https://github.com/hehehai/AudioSmith).
+- [VoxtMini](https://actnow.dev/voxtmini) - Free, open-source (Apache-2.0) voice input for Apple silicon Macs: dictate in English, Chinese or Japanese in any app, then translate or rewrite, with local models by default. [Source](https://github.com/hehehai/VoxtMini).
 
 ## Essentials
 
