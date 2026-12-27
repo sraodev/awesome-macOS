@@ -42,6 +42,7 @@ jobs:
           args: >-
             --no-progress --max-retries 3 --timeout 30
             --accept 200..=299,403,429
+            --exclude '^https://img\.shields\.io/github/stars/'
             --exclude '^https://github\.com/you/'
             --exclude '^https://github\.com/sraodev/awesome-macOS/(edit|issues/new)'
             README.md CONTRIBUTING.md

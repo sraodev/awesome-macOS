@@ -15,7 +15,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-ENTRY = re.compile(r"^- \[([^\]]+)\]\(https://github\.com/([^/)\s]+/[^/)\s#]+)/?\) - ", re.M)
+ENTRY = re.compile(r"^- \[([^\]]+)\]\(https://github\.com/([^/)\s]+/[^/)\s#]+)/?\)(?: !\[Stars\]\([^)\s]+\))? - ", re.M)
 MIN_AGE = timedelta(days=30)
 MAX_QUIET = timedelta(days=365)
 
