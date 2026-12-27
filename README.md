@@ -67,6 +67,7 @@
 
 - [Barrette](https://github.com/Leeevai/barrette) - Adds now playing, clipboard history, a file shelf and system stats to the notch, also on Macs without one. 🔓
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native menu bar productivity HUD with calendar, timer, and notes. 🔓
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Animated pets that walk around your desktop, with a sprite studio and an MCP server for coding agents. For Apple silicon.
 - [Itsycal](https://www.mowglii.com/itsycal/) - Tiny calendar for your Mac's menu bar.
 - [Needle](https://github.com/Yvsleyen00941/Needle) - Album cover and track title beside the Dock. 🔓
 
