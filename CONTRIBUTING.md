@@ -29,8 +29,10 @@ Tests, automatic builds and notarization by Apple are good signs, but not requir
 2. Add one line to the category that fits, in alphabetical order:
 
    ```markdown
-   - [App Name](https://github.com/you/your-app) - What it does, in one sentence.
+   - [App Name](https://github.com/you/your-app) ![Stars](https://img.shields.io/github/stars/you/your-app?style=flat&label=%E2%98%85&color=555) - What it does, in one sentence.
    ```
+
+   Replace `you/your-app` in both places. The second one shows your GitHub stars, and there is no minimum.
 
 3. Open a pull request with one app in it, and fill in the short checklist.
 

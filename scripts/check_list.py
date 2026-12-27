@@ -4,7 +4,9 @@ import re
 import sys
 from pathlib import Path
 
-ENTRY = re.compile(r"^- \[([^\]]+)\]\((https://[^)\s]+)\) - (\S.*)$")
+ENTRY = re.compile(r"^- \[([^\]]+)\]\((https://[^)\s]+)\)(?: !\[Stars\]\(([^)\s]+)\))? - (\S.*)$")
+REPO = re.compile(r"https://github\.com/([^/\s]+/[^/\s#]+)/?$")
+BADGE = "https://img.shields.io/github/stars/{}?style=flat&label=%E2%98%85&color=555"
 NOT_LISTS = {"Contents", "Add your app", "Thank you", "License"}
 
 
@@ -23,9 +25,13 @@ def check(text):
             continue
         match = ENTRY.match(line)
         if not match:
-            problems.append((number, "write it as: - [App Name](https://link) - What it does."))
+            problems.append((number, "write it like the example in CONTRIBUTING.md"))
             continue
-        name, link, description = match.groups()
+        name, link, badge, description = match.groups()
+        repo = REPO.match(link)
+        if repo and (badge or "").casefold() != BADGE.format(repo[1]).casefold():
+            wanted = f"![Stars]({BADGE.format(repo[1])})"
+            problems.append((number, f"{name}: after the link, put {wanted}"))
         words = description.removesuffix("🔓").rstrip()
         if not words.endswith((".", "!", "?")):
             problems.append((number, f"{name}: end the description with a period"))
