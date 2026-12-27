@@ -13,5 +13,6 @@ Thank you for contributing! 🎉
 
 - Are you the developer?
 - Is it not notarized by Apple? If so, add 🔓 to the line.
+- Is it closed source? If so, add links that show it is on the Mac App Store or notarized, who makes it, its privacy policy, and its prices.
 - Does it have paid features?
 - Does it need sensitive permissions, or send data to a server?

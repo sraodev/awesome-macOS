@@ -7,6 +7,8 @@ from pathlib import Path
 ENTRY = re.compile(r"^- \[([^\]]+)\]\((https://[^)\s]+)\)(?: !\[Stars\]\(([^)\s]+)\))? - (\S.*)$")
 REPO = re.compile(r"https://github\.com/([^/\s]+/[^/\s#]+)/?$")
 BADGE = "https://img.shields.io/github/stars/{}?style=flat&label=%E2%98%85&color=555"
+# Several tools on one site, most of them with their own repository.
+NO_LABEL = {"Objective-See"}
 NOT_LISTS = {"Contents", "Add your app", "Thank you", "License"}
 
 
@@ -32,6 +34,8 @@ def check(text):
         if repo and (badge or "").casefold() != BADGE.format(repo[1]).casefold():
             wanted = f"![Stars]({BADGE.format(repo[1])})"
             problems.append((number, f"{name}: after the link, put {wanted}"))
+        if not repo and not badge and name not in NO_LABEL and not description.startswith("Closed source. "):
+            problems.append((number, f'{name}: start the description with "Closed source.", or link to the source code'))
         words = description.removesuffix("🔓").rstrip()
         if not words.endswith((".", "!", "?")):
             problems.append((number, f"{name}: end the description with a period"))

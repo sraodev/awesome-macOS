@@ -2,7 +2,7 @@
 
 # Awesome macOS
 
-**Open-source Mac apps and tools worth installing, many of them sent in by the people who build them.**
+**Awesome Mac apps and tools, open source first. Many are sent in by the people who build them.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -30,6 +30,8 @@
 - [Windows and Input](#windows-and-input)
 
 **★** is the live number of GitHub stars. It shows how well known a project is, not how good it is, so give the new ones a chance too.
+
+**Closed source** in a description means that nobody outside can check the code. Those apps have to meet [extra rules](CONTRIBUTING.md#closed-source-apps). Everything else is open source, or mostly so.
 
 **Before you install:** 🔓 means the developer says the app is not notarized by Apple, so macOS will warn you the first time you open it. Not every app has been checked for this, and a listing is not a security review. Download only from the developer's own page.
 
@@ -120,7 +122,7 @@
 
 3. Open a pull request. Listing your own app is fine, just say so.
 
-Apps need to be ready for everyday use: stable, maintained, and public for at least 30 days. The [readiness matrix](CONTRIBUTING.md#readiness-matrix) has the details, and there is no limit per developer. Not sure your app fits, or don't want to use Git? [Suggest it in an issue](https://github.com/sraodev/awesome-macOS/issues/new/choose).
+Open-source and closed-source apps are both welcome. They need to be ready for everyday use: stable, maintained, and public for at least 30 days. The [readiness matrix](CONTRIBUTING.md#readiness-matrix) has the details, and there is no limit per developer. Not sure your app fits, or don't want to use Git? [Suggest it in an issue](https://github.com/sraodev/awesome-macOS/issues/new/choose).
 
 Found a dead link or an abandoned app? Fixing the list is as welcome as adding to it.
 
