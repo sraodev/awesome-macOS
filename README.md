@@ -34,6 +34,7 @@
 ## AI and Knowledge
 
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) - Desktop workbench for running several AI agents, with separate workspaces and scheduled tasks. For macOS 13 or later.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ## Audio and Music
