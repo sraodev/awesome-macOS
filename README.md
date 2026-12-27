@@ -34,10 +34,12 @@
 ## AI and Knowledge
 
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
+- [MyAgents](https://github.com/hAcKlyc/MyAgents) - Desktop workbench for running several AI agents, with separate workspaces and scheduled tasks. For macOS 13 or later.
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ## Audio and Music
 
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Voice studio for text to speech, voice cloning, audiobooks, dubbing and transcription, with models that run offline. For Apple silicon and macOS 15 or later.
 - [LyricGlow](https://github.com/ateymoori/lyricglow) - Menu bar app with real-time synced lyrics for Spotify and Apple Music, word-by-word highlighting and translation into 43 languages.
 
 ## Developer Tools
@@ -66,6 +68,7 @@
 
 - [Barrette](https://github.com/Leeevai/barrette) - Adds now playing, clipboard history, a file shelf and system stats to the notch, also on Macs without one. 🔓
 - [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native menu bar productivity HUD with calendar, timer, and notes. 🔓
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Animated pets that walk around your desktop, with a sprite studio and an MCP server for coding agents. For Apple silicon.
 - [Itsycal](https://www.mowglii.com/itsycal/) - Tiny calendar for your Mac's menu bar.
 - [Needle](https://github.com/Yvsleyen00941/Needle) - Album cover and track title beside the Dock. 🔓
 
@@ -79,7 +82,9 @@
 ## Productivity and Writing
 
 - [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
+- [Plainsay](https://github.com/conrader/plainsay) - Native dictation with account-free local transcription, up to 10 minutes per recording. Optional paid cloud. For Apple silicon and macOS 14 or later.
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native Markdown editor and reader. 🔓
+- [VoxtMini](https://github.com/hehehai/VoxtMini) - Voice input in any app: dictate in English, Chinese or Japanese, then translate or rewrite, with local models by default. For Apple silicon and macOS 15 or later.
 
 ## Security and Recovery
 
