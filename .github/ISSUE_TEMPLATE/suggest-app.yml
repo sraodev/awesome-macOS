@@ -1,0 +1,38 @@
+name: Suggest an app
+description: Tell us about an open-source Mac app that belongs on the list
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: App name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the source code
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: One or two plain sentences.
+    validations:
+      required: true
+  - type: dropdown
+    id: developer
+    attributes:
+      label: Are you the developer?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything people should know before installing?
+      description: For example, not notarized by Apple, paid features, or special permissions.
