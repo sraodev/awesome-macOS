@@ -78,7 +78,6 @@
 
 ## Productivity and Writing
 
-- [Boost Note](https://boostnote.io) - Markdown editor for developers on Mac, Windows and Linux.
 - [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native Markdown editor and reader. 🔓
 
