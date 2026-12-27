@@ -1,0 +1,28 @@
+name: Report a problem with an entry
+description: Dead link, abandoned app, wrong description or a safety concern
+title: "Problem: "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Dead link
+        - Abandoned or archived
+        - Wrong or outdated description
+        - No longer open source
+        - Safety concern
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For a safety concern, please add a link to the evidence.

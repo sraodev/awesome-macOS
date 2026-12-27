@@ -1,66 +1,125 @@
-<p align="center">
-  <img align="right" src="https://github.com/sraodev/super/blob/master/assets/icons-super-48.png" width="48" title="hover text"> 
-</p>
+<div align="center">
 
-# Awesome   macOS [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-A curated list of awesome macOS open source applications for macOS. This list contains a lot of native, and cross-platform apps Inspired by awesome-... stuff.
+# Awesome macOS
 
-## Content
-  - [Applications](#applications)
-  - [Essentials](#essentials)
-  - [Security](#security)
+**Open-source Mac apps and tools worth installing, many of them sent in by the people who build them.**
 
-## Applications
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-* [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native macOS menu bar productivity HUD with calendar, timer, and notes.
-* [Tape](https://github.com/Yvsleyen00941/Tape) - Native macOS stock ticker in the unused corner space beside the Dock.
-* [Skyrocket](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) - Floating Mac window for stock prices, an intraday chart, and target-price alerts. It does not connect to a broker.
-* [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native markdown editor and reader for macOS.
-* [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling.
-* [Visual Studio Code](https://code.visualstudio.com) - Visual Studio Code is a lightweight but powerful source code editor which runs on your macOS.
-- [Atom](https://atom.io) - A hackable text editor for the 21st Century.
-- [FiraCode](https://github.com/tonsky/FiraCode) - Free monospaced font with programming ligatures.
-- [Boost Note](https://boostnote.io) - A markdown editor for developers on Mac, Windows and Linux.
-- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinated by a Commander through one chat.
-- [mac-tune](https://github.com/rodrigomcps/mac-tune) - Check MacBook storage, AI tool caches and battery drain, then compare free space in a local report.
-- [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Open-source network monitoring and diagnostics CLI with an MCP server.
-- [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents: typed task, validation, merge, and release-readiness boundaries, with a dedicated branch/worktree per task.
-- [BoardEject](https://github.com/royalpinto007/boardeject) - Open-source macOS utility that exports Apple Freeform boards to editable Excalidraw and creates verified local archives with originals, processing stays local on the Mac.
-- [Glim](https://github.com/NeoPanic/Glim) - Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.
-- [Swivel](https://github.com/jonathanlotan/Swivel) - Free, open-source menu bar app that opens a radial wheel while you drag files, to convert images, video, audio, documents and archives, or resize, compress and OCR them.
-- [Oh My Android](https://github.com/ateymoori/oh-my-android) - Native macOS control panel for the Android Emulator and phones: one-click dark mode, font scale, RTL, TalkBack, network and GPS, plus a Layout Inspector in dp.
-- [IconCraft](https://github.com/gshipman223/IconCraft) - Free, open-source macOS app for customizing app names and icons, with backups and restore controls.
-- [LyricGlow](https://github.com/ateymoori/lyricglow) - Free, open-source menu bar app with real-time synced lyrics for Spotify and Apple Music, word-by-word highlighting and translation into 43 languages.
+[Browse the list](#contents) · [Add your app](#add-your-app) · [Report a problem](https://github.com/sraodev/awesome-macOS/issues/new/choose)
 
-- [Louppe](https://github.com/murlexander/louppe-media-culler) - Free, native macOS app for culling photos and video from folders and memory cards, with keyboard picks and export of selected originals.
-- [LumaView](https://github.com/ixiehao/LumaView) - Native macOS image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs.
-- [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native macOS front end for batch video conversion, trimming, cropping, rotation, and merging; requires FFmpeg and ffprobe.
-- [ShotMap](https://github.com/ixiehao/ShotMap) - Native macOS app for turning videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
+</div>
+
+> [!TIP]
+> **Built something for the Mac?** First-time contributors and solo developers are welcome here. Adding your app takes one line: [see how](#add-your-app).
+
+## Contents
+
+- [AI and Knowledge](#ai-and-knowledge)
+- [Audio and Music](#audio-and-music)
+- [Developer Tools](#developer-tools)
+- [Files and Documents](#files-and-documents)
+- [Finance](#finance)
+- [Menu Bar, Dock and Notch](#menu-bar-dock-and-notch)
+- [Photo and Video](#photo-and-video)
+- [Productivity and Writing](#productivity-and-writing)
+- [Security and Recovery](#security-and-recovery)
+- [System and Maintenance](#system-and-maintenance)
+- [Windows and Input](#windows-and-input)
+
+**Before you install:** 🔓 means the developer says the app is not notarized by Apple, so macOS will warn you the first time you open it. Not every app has been checked for this, and a listing is not a security review. Download only from the developer's own page.
+
+## AI and Knowledge
+
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint.
-- [TripleClick](https://github.com/wilu222/tripleclick) - Free, open-source macOS menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.
-- [Barrette](https://github.com/Leeevai/barrette) - Open-source notch with now playing, clipboard history, a file shelf and system stats, also on Macs without a notch.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinated by a Commander through one chat.
 
-## Essentials
+## Audio and Music
 
-- [Homebrew](https://brew.sh) - Install the Homebrew package manager.
-- [iTerm2](https://www.iterm2.com) - iTerm2 is a replacement for Terminal and the successor to iTerm.
-- [ohmyzsh](https://ohmyz.sh) - Oh My Zsh is a delightful, open source, community-driven framework for managing your Zsh configuration.
-- [Itsycal](http://www.mowglii.com/itsycal) - Itsycal is a tiny calendar for your Mac's menu bar.
-- [Rectangle](https://github.com/rxhanson/Rectangle) - Move and resize windows on macOS with keyboard shortcuts and snap areas.
-- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Restore macOS windows to their right monitor, Space, and position automatically when plugging an external display back in.
+- [LyricGlow](https://github.com/ateymoori/lyricglow) - Menu bar app with real-time synced lyrics for Spotify and Apple Music, word-by-word highlighting and translation into 43 languages.
+
+## Developer Tools
+
+- [FiraCode](https://github.com/tonsky/FiraCode) - Free monospaced font with programming ligatures.
+- [Homebrew](https://brew.sh) - The package manager for macOS.
+- [iTerm2](https://www.iterm2.com) - Replacement for Terminal and the successor to iTerm.
+- [Kilobat CLI](https://github.com/seifip/kilobat-cli) - Network monitoring and diagnostics CLI with an MCP server.
+- [Oh My Android](https://github.com/ateymoori/oh-my-android) - Native control panel for the Android Emulator and phones: one-click dark mode, font scale, RTL, TalkBack, network and GPS, plus a Layout Inspector in dp.
+- [Oh My Zsh](https://ohmyz.sh) - Community-driven framework for managing your Zsh configuration.
+- [Visual Studio Code](https://code.visualstudio.com) - Lightweight but powerful source code editor.
+- [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents: typed task, validation, merge, and release-readiness boundaries, with a dedicated branch/worktree per task.
+
+## Files and Documents
+
+- [BoardEject](https://github.com/royalpinto007/boardeject) - Exports Apple Freeform boards to editable Excalidraw and creates verified local archives with originals. Processing stays on the Mac.
+- [Glim](https://github.com/NeoPanic/Glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.
+- [Swivel](https://github.com/jonathanlotan/Swivel) - Menu bar app that opens a radial wheel while you drag files, to convert images, video, audio, documents and archives, or resize, compress and OCR them.
+
+## Finance
+
+- [Skyrocket](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) - Floating window for stock prices, an intraday chart, and target-price alerts. It does not connect to a broker. Beta, for Apple silicon and macOS 26 or later. 🔓
+- [Tape](https://github.com/Yvsleyen00941/Tape) - Native stock ticker in the unused corner space beside the Dock. 🔓
+
+## Menu Bar, Dock and Notch
+
+- [Barrette](https://github.com/Leeevai/barrette) - Adds now playing, clipboard history, a file shelf and system stats to the notch, also on Macs without one. 🔓
+- [Cockpit](https://github.com/Yvsleyen00941/Cockpit) - Native menu bar productivity HUD with calendar, timer, and notes. 🔓
+- [Itsycal](https://www.mowglii.com/itsycal/) - Tiny calendar for your Mac's menu bar.
+- [Needle](https://github.com/Yvsleyen00941/Needle) - Album cover and track title beside the Dock. 🔓
+
+## Photo and Video
+
+- [Louppe](https://github.com/murlexander/louppe-media-culler) - Native app for culling photos and video from folders and memory cards, with keyboard picks and export of selected originals.
+- [LumaView](https://github.com/ixiehao/LumaView) - Native image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs.
+- [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native front end for batch video conversion, trimming, cropping, rotation, and merging. Requires FFmpeg and ffprobe.
+- [ShotMap](https://github.com/ixiehao/ShotMap) - Turns videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
+
+## Productivity and Writing
+
+- [Boost Note](https://boostnote.io) - Markdown editor for developers on Mac, Windows and Linux.
+- [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
+- [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native Markdown editor and reader. 🔓
+
+## Security and Recovery
+
+- [Objective-See](https://objective-see.com/products.html) - Free Mac security tools.
+- [TestDisk](https://github.com/cgsecurity/testdisk) - Checks the partition and boot sectors of your disks, and helps recover lost partitions.
+
+## System and Maintenance
+
+- [IconCraft](https://github.com/gshipman223/IconCraft) - Customizes app names and icons, with backups and restore controls.
+- [mac-cleanup](https://github.com/mac-cleanup/mac-cleanup-py) - Cleanup script for macOS with a dry-run mode.
+- [mac-tune](https://github.com/rodrigomcps/mac-tune) - Checks MacBook storage, AI tool caches and battery drain, then compares free space in a local report.
+
+## Windows and Input
+
+- [Barrier](https://github.com/debauchee/barrier) - Shares one keyboard and mouse between several computers.
 - [Command Reopen](https://github.com/Feng6611/mac-command-reopen) - Makes Cmd+Tab restore minimized and closed windows with zero permissions.
-- [MacCleanUp](https://github.com/fwartner/mac-cleanup) - A cleanup script for macOS 
-- [Barrier](https://github.com/debauchee/barrier) - Open-source KVM software 
+- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Restores windows to their right monitor, Space, and position automatically when plugging an external display back in.
+- [Rectangle](https://github.com/rxhanson/Rectangle) - Moves and resizes windows with keyboard shortcuts and snap areas.
+- [TripleClick](https://github.com/wilu222/tripleclick) - Menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.
 
-## Security
+## Add your app
 
-- [Mac Security](https://objective-see.com/products.html) Free Mac Security Tools
-- [TestDisk](https://github.com/cgsecurity/testdisk) - TestDisk checks the partition and boot sectors of your disks. It is very useful in recovering lost partitions.
+1. [Edit the README](https://github.com/sraodev/awesome-macOS/edit/master/README.md). GitHub makes a copy for you.
+2. Add one line to the category that fits, in alphabetical order:
 
-# Contributing
-Please take a quick gander at the [contribution guidelines]() for details.
+   ```markdown
+   - [App Name](https://github.com/you/your-app) - What it does, in one sentence.
+   ```
 
-#### *If you see a project or link here that is no longer maintained or is not a good fit, please submit a pull request to improve this document. Thank you!*
+3. Open a pull request. Listing your own app is fine, just say so.
 
+The [contribution guide](CONTRIBUTING.md) has the short list of requirements. Not sure your app fits, or don't want to use Git? [Suggest it in an issue](https://github.com/sraodev/awesome-macOS/issues/new/choose).
 
-- [Needle](https://github.com/Yvsleyen00941/Needle) - Album cover and track title beside the Dock.
+Found a dead link or an abandoned app? Fixing the list is as welcome as adding to it.
+
+## Thank you
+
+This list exists because of [everyone who has contributed](https://github.com/sraodev/awesome-macOS/graphs/contributors). If it helped you find something good, star the repo so that more people find these apps.
+
+## License
+
+The list is under the [MIT License](LICENSE). Each app has its own license.
