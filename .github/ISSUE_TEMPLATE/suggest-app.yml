@@ -1,5 +1,5 @@
 name: Suggest an app
-description: Tell us about an open-source Mac app that belongs on the list
+description: Tell us about a Mac app that belongs on the list, open source or not
 title: "Add: "
 body:
   - type: input
@@ -11,7 +11,7 @@ body:
   - type: input
     id: source
     attributes:
-      label: Link to the source code
+      label: Link to the source code, or to the website if it is closed source
       placeholder: https://github.com/...
     validations:
       required: true
@@ -35,4 +35,4 @@ body:
     id: notes
     attributes:
       label: Anything people should know before installing?
-      description: For example, not notarized by Apple, paid features, or special permissions.
+      description: For example, not notarized by Apple, paid features, or special permissions. For a closed-source app, please also say who makes it, and link to its privacy policy and prices.

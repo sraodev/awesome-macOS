@@ -16,7 +16,7 @@ body:
         - Dead link
         - Abandoned or archived
         - Wrong or outdated description
-        - No longer open source
+        - License or price changed
         - Safety concern
         - Something else
     validations:
