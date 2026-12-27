@@ -61,6 +61,7 @@
 ## Files and Documents
 
 - [BoardEject](https://github.com/royalpinto007/boardeject) ![Stars](https://img.shields.io/github/stars/royalpinto007/boardeject?style=flat&label=%E2%98%85&color=555) - Exports Apple Freeform boards to editable Excalidraw and creates verified local archives with originals. Processing stays on the Mac. 🔓
+- [DirDeck](https://dirdeck.com/en/) - Closed source. Organize files in up to four panes and edit ZIP archives in place on macOS 15 or later (seven-day trial, then US$4 a year or US$19 once).
 - [Glim](https://github.com/NeoPanic/Glim) ![Stars](https://img.shields.io/github/stars/NeoPanic/Glim?style=flat&label=%E2%98%85&color=555) - File viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. 🔓
 - [Swivel](https://github.com/jonathanlotan/Swivel) ![Stars](https://img.shields.io/github/stars/jonathanlotan/Swivel?style=flat&label=%E2%98%85&color=555) - Menu bar app that opens a radial wheel while you drag files, to convert images, video, audio, documents and archives, or resize, compress and OCR them.
 
