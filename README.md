@@ -80,6 +80,7 @@
 ## Productivity and Writing
 
 - [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
+- [Plainsay](https://github.com/conrader/plainsay) - Native dictation with account-free local transcription, up to 10 minutes per recording. Optional paid cloud. For Apple silicon and macOS 14 or later.
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native Markdown editor and reader. 🔓
 - [VoxtMini](https://github.com/hehehai/VoxtMini) - Voice input in any app: dictate in English, Chinese or Japanese, then translate or rewrite, with local models by default. For Apple silicon and macOS 15 or later.
 
