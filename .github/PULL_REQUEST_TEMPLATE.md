@@ -5,10 +5,9 @@ Thank you for contributing! 🎉
 
 **If you are adding an app**
 
-- [ ] It has public source code and an open-source license
+- [ ] It meets the [readiness matrix](https://github.com/sraodev/awesome-macOS/blob/master/CONTRIBUTING.md#readiness-matrix): open, installable, stable, proven for 30 days, maintained and honest
 - [ ] It is one line, in the category that fits, in alphabetical order
 - [ ] The description is one plain sentence that ends with a period
-- [ ] The same developer has no more than 3 apps on the list
 
 **Please tell us** (write "no" where it doesn't apply)
 

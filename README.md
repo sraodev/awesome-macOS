@@ -33,7 +33,7 @@
 
 ## AI and Knowledge
 
-- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint.
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ## Audio and Music
@@ -53,8 +53,8 @@
 
 ## Files and Documents
 
-- [BoardEject](https://github.com/royalpinto007/boardeject) - Exports Apple Freeform boards to editable Excalidraw and creates verified local archives with originals. Processing stays on the Mac.
-- [Glim](https://github.com/NeoPanic/Glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace.
+- [BoardEject](https://github.com/royalpinto007/boardeject) - Exports Apple Freeform boards to editable Excalidraw and creates verified local archives with originals. Processing stays on the Mac. 🔓
+- [Glim](https://github.com/NeoPanic/Glim) - File viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. 🔓
 - [Swivel](https://github.com/jonathanlotan/Swivel) - Menu bar app that opens a radial wheel while you drag files, to convert images, video, audio, documents and archives, or resize, compress and OCR them.
 
 ## Finance
@@ -72,9 +72,9 @@
 ## Photo and Video
 
 - [Louppe](https://github.com/murlexander/louppe-media-culler) - Native app for culling photos and video from folders and memory cards, with keyboard picks and export of selected originals.
-- [LumaView](https://github.com/ixiehao/LumaView) - Native image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs.
-- [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native front end for batch video conversion, trimming, cropping, rotation, and merging. Requires FFmpeg and ffprobe.
-- [ShotMap](https://github.com/ixiehao/ShotMap) - Turns videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export.
+- [LumaView](https://github.com/ixiehao/LumaView) - Native image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs. 🔓
+- [MP4Flow](https://github.com/ixiehao/MP4Flow) - Native front end for batch video conversion, trimming, cropping, rotation, and merging. Requires FFmpeg and ffprobe. 🔓
+- [ShotMap](https://github.com/ixiehao/ShotMap) - Turns videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export. 🔓
 
 ## Productivity and Writing
 
@@ -94,11 +94,10 @@
 
 ## Windows and Input
 
-- [Barrier](https://github.com/debauchee/barrier) - Shares one keyboard and mouse between several computers.
 - [Command Reopen](https://github.com/Feng6611/mac-command-reopen) - Makes Cmd+Tab restore minimized and closed windows with zero permissions.
-- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Restores windows to their right monitor, Space, and position automatically when plugging an external display back in.
+- [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Restores windows to their right monitor, Space, and position automatically when plugging an external display back in. 🔓
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Moves and resizes windows with keyboard shortcuts and snap areas.
-- [TripleClick](https://github.com/wilu222/tripleclick) - Menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag.
+- [TripleClick](https://github.com/wilu222/tripleclick) - Menu bar app that turns a three-finger trackpad click into a middle click, with an optional middle-drag. 🔓
 
 ## Add your app
 
@@ -111,7 +110,7 @@
 
 3. Open a pull request. Listing your own app is fine, just say so.
 
-The [contribution guide](CONTRIBUTING.md) has the short list of requirements. Not sure your app fits, or don't want to use Git? [Suggest it in an issue](https://github.com/sraodev/awesome-macOS/issues/new/choose).
+Apps need to be ready for everyday use: stable, maintained, and public for at least 30 days. The [readiness matrix](CONTRIBUTING.md#readiness-matrix) has the details, and there is no limit per developer. Not sure your app fits, or don't want to use Git? [Suggest it in an issue](https://github.com/sraodev/awesome-macOS/issues/new/choose).
 
 Found a dead link or an abandoned app? Fixing the list is as welcome as adding to it.
 

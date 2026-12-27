@@ -46,3 +46,23 @@ jobs:
             --exclude '^https://github\.com/sraodev/awesome-macOS/(edit|issues/new)'
             README.md CONTRIBUTING.md
           fail: true
+
+  ready:
+    name: Ready for everyday use
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # New entries have to pass. For listed ones, problems are only warnings.
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
+            git show HEAD^1:README.md > "$RUNNER_TEMP/old.md"
+            python3 scripts/check_ready.py "$RUNNER_TEMP/old.md"
+          else
+            python3 scripts/check_ready.py
+          fi
