@@ -52,6 +52,7 @@
 - [Kilobat CLI](https://github.com/seifip/kilobat-cli) ![Stars](https://img.shields.io/github/stars/seifip/kilobat-cli?style=flat&label=%E2%98%85&color=555) - Network monitoring and diagnostics CLI with an MCP server.
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) ![Stars](https://img.shields.io/github/stars/ateymoori/oh-my-android?style=flat&label=%E2%98%85&color=555) - Native control panel for the Android Emulator and phones: one-click dark mode, font scale, RTL, TalkBack, network and GPS, plus a Layout Inspector in dp.
 - [Oh My Zsh](https://ohmyz.sh) ![Stars](https://img.shields.io/github/stars/ohmyzsh/ohmyzsh?style=flat&label=%E2%98%85&color=555) - Community-driven framework for managing your Zsh configuration.
+- [Pake](https://github.com/tw93/Pake) ![Stars](https://img.shields.io/github/stars/tw93/Pake?style=flat&label=%E2%98%85&color=555) - Command-line tool that turns any website into a lightweight desktop app. A separate app has a paid license.
 - [Visual Studio Code](https://code.visualstudio.com) ![Stars](https://img.shields.io/github/stars/microsoft/vscode?style=flat&label=%E2%98%85&color=555) - Lightweight but powerful source code editor.
 - [YYLO](https://github.com/yylo-dev/yylo) ![Stars](https://img.shields.io/github/stars/yylo-dev/yylo?style=flat&label=%E2%98%85&color=555) - Command-line orchestrator for coding agents: typed task, validation, merge, and release-readiness boundaries, with a dedicated branch/worktree per task.
 
@@ -84,6 +85,7 @@
 ## Productivity and Writing
 
 - [Hup](https://github.com/Yvsleyen00941/Hup) ![Stars](https://img.shields.io/github/stars/Yvsleyen00941/Hup?style=flat&label=%E2%98%85&color=555) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
+- [MiaoYan](https://github.com/tw93/MiaoYan) ![Stars](https://img.shields.io/github/stars/tw93/MiaoYan?style=flat&label=%E2%98%85&color=555) - Native Markdown notebook that keeps notes as plain files, with split preview, LaTeX and Mermaid. The App Store version has a paid unlock. For macOS 12 or later.
 - [Plainsay](https://github.com/conrader/plainsay) ![Stars](https://img.shields.io/github/stars/conrader/plainsay?style=flat&label=%E2%98%85&color=555) - Native dictation with account-free local transcription, up to 10 minutes per recording. Optional paid cloud. For Apple silicon and macOS 14 or later.
 - [Rime](https://github.com/Yvsleyen00941/Rime) ![Stars](https://img.shields.io/github/stars/Yvsleyen00941/Rime?style=flat&label=%E2%98%85&color=555) - Distraction-free native Markdown editor and reader. 🔓
 - [VoxtMini](https://github.com/hehehai/VoxtMini) ![Stars](https://img.shields.io/github/stars/hehehai/VoxtMini?style=flat&label=%E2%98%85&color=555) - Voice input in any app: dictate in English, Chinese or Japanese, then translate or rewrite, with local models by default. For Apple silicon and macOS 15 or later.
@@ -98,6 +100,7 @@
 - [IconCraft](https://github.com/gshipman223/IconCraft) ![Stars](https://img.shields.io/github/stars/gshipman223/IconCraft?style=flat&label=%E2%98%85&color=555) - Customizes app names and icons, with backups and restore controls.
 - [mac-cleanup](https://github.com/mac-cleanup/mac-cleanup-py) ![Stars](https://img.shields.io/github/stars/mac-cleanup/mac-cleanup-py?style=flat&label=%E2%98%85&color=555) - Cleanup script for macOS with a dry-run mode.
 - [mac-tune](https://github.com/rodrigomcps/mac-tune) ![Stars](https://img.shields.io/github/stars/rodrigomcps/mac-tune?style=flat&label=%E2%98%85&color=555) - Checks MacBook storage, AI tool caches and battery drain, then compares free space in a local report.
+- [Mole](https://github.com/tw93/Mole) ![Stars](https://img.shields.io/github/stars/tw93/Mole?style=flat&label=%E2%98%85&color=555) - Command-line tool for cleanup, uninstalling apps, disk analysis and system monitoring. The separate Mac app is paid. For macOS 12 or later.
 
 ## Windows and Input
 
