@@ -38,6 +38,7 @@
 
 ## Audio and Music
 
+- [AudioSmith](https://github.com/hehehai/AudioSmith) - Voice studio for text to speech, voice cloning, audiobooks, dubbing and transcription, with models that run offline. For Apple silicon and macOS 15 or later.
 - [LyricGlow](https://github.com/ateymoori/lyricglow) - Menu bar app with real-time synced lyrics for Spotify and Apple Music, word-by-word highlighting and translation into 43 languages.
 
 ## Developer Tools
@@ -80,6 +81,7 @@
 
 - [Hup](https://github.com/Yvsleyen00941/Hup) - Menu bar study buddy that climbs onto your browser when TikTok or Instagram is in front, and closes the tab if you keep scrolling. 🔓
 - [Rime](https://github.com/Yvsleyen00941/Rime) - Distraction-free native Markdown editor and reader. 🔓
+- [VoxtMini](https://github.com/hehehai/VoxtMini) - Voice input in any app: dictate in English, Chinese or Japanese, then translate or rewrite, with local models by default. For Apple silicon and macOS 15 or later.
 
 ## Security and Recovery
 
