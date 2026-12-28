@@ -37,6 +37,7 @@
 
 ## AI and Knowledge
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) ![Stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=flat&label=%E2%98%85&color=555) - Shared MCP rooms and local SQLite hub connecting Claude Code, Codex, Gemini, and Cursor agents with cross-agent mentions, proposal voting, and optional paid hosted relay (sends agent traffic to agents-chat.com). 🔓
 - [Knovum](https://github.com/madebyzan/knovum) ![Stars](https://img.shields.io/github/stars/madebyzan/knovum?style=flat&label=%E2%98%85&color=555) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) ![Stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=flat&label=%E2%98%85&color=555) - Desktop workbench for running several AI agents, with separate workspaces and scheduled tasks. For macOS 13 or later.
 - [Orkas](https://github.com/Orkas-AI/Orkas) ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=%E2%98%85&color=555) - Local-first desktop AI workforce coordinated by a Commander through one chat.
