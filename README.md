@@ -37,6 +37,7 @@
 
 ## AI and Knowledge
 
+- [Alook](https://github.com/alookai/alook) ![Stars](https://img.shields.io/github/stars/alookai/alook?style=flat-square) - Open-source (Apache-2.0) multiplayer AI team chat for macOS connecting teams, clients & local coding agents ([alook.ai](https://alook.ai/slack-alternative)).
 - [Knovum](https://github.com/madebyzan/knovum) ![Stars](https://img.shields.io/github/stars/madebyzan/knovum?style=flat&label=%E2%98%85&color=555) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) ![Stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=flat&label=%E2%98%85&color=555) - Desktop workbench for running several AI agents, with separate workspaces and scheduled tasks. For macOS 13 or later.
 - [Orkas](https://github.com/Orkas-AI/Orkas) ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=%E2%98%85&color=555) - Local-first desktop AI workforce coordinated by a Commander through one chat.
