@@ -45,6 +45,7 @@
 
 - [AudioSmith](https://github.com/hehehai/AudioSmith) ![Stars](https://img.shields.io/github/stars/hehehai/AudioSmith?style=flat&label=%E2%98%85&color=555) - Voice studio for text to speech, voice cloning, audiobooks, dubbing and transcription, with models that run offline. For Apple silicon and macOS 15 or later.
 - [LyricGlow](https://github.com/ateymoori/lyricglow) ![Stars](https://img.shields.io/github/stars/ateymoori/lyricglow?style=flat&label=%E2%98%85&color=555) - Menu bar app with real-time synced lyrics for Spotify and Apple Music, word-by-word highlighting and translation into 43 languages.
+- [Lyrimuse](https://github.com/Yudaotor/lyrimuse) ![Stars](https://img.shields.io/github/stars/Yudaotor/lyrimuse?style=flat&label=%E2%98%85&color=555) - Synced lyrics on the desktop, in the menu bar or under the notch, for Apple Music, Spotify and other players. For macOS 14 or later. 🔓
 
 ## Developer Tools
 
