@@ -80,10 +80,10 @@
 
 ## Photo and Video
 
+- [ClipArray](https://github.com/ixiehao/ClipArray) ![Stars](https://img.shields.io/github/stars/ixiehao/ClipArray?style=flat&label=%E2%98%85&color=555) - Turns videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export. 🔓
 - [Louppe](https://github.com/murlexander/louppe-media-culler) ![Stars](https://img.shields.io/github/stars/murlexander/louppe-media-culler?style=flat&label=%E2%98%85&color=555) - Native app for culling photos and video from folders and memory cards, with keyboard picks and export of selected originals.
 - [LumaView](https://github.com/ixiehao/LumaView) ![Stars](https://img.shields.io/github/stars/ixiehao/LumaView?style=flat&label=%E2%98%85&color=555) - Native image viewer for browsing folders, viewing EXIF metadata, and reading multipage PDFs. 🔓
 - [MP4Flow](https://github.com/ixiehao/MP4Flow) ![Stars](https://img.shields.io/github/stars/ixiehao/MP4Flow?style=flat&label=%E2%98%85&color=555) - Native front end for batch video conversion, trimming, cropping, rotation, and merging. Requires FFmpeg and ffprobe. 🔓
-- [ClipArray](https://github.com/ixiehao/ClipArray) ![Stars](https://img.shields.io/github/stars/ixiehao/ClipArray?style=flat&label=%E2%98%85&color=555) - Turns videos into storyboard images with smart frame selection, a manual timeline, and local PNG/JPG export. 🔓
 
 ## Productivity and Writing
 
