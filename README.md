@@ -37,6 +37,7 @@
 
 ## AI and Knowledge
 
+- [Dicta](https://actnow.dev/dicta) - Closed source. Records calls and meetings without a bot, then transcribes them, separates the speakers and writes summaries with models that run on your Mac. 15-day trial, then $8.99 once for two Macs. For Apple silicon and macOS 15 or later.
 - [Knovum](https://github.com/madebyzan/knovum) ![Stars](https://img.shields.io/github/stars/madebyzan/knovum?style=flat&label=%E2%98%85&color=555) - Local-first knowledge workspace that transcribes recordings, OCRs scans and searches notes on your Mac, with answers citing the exact page, paragraph or timestamp and a model you configure, including a local Ollama endpoint. 🔓
 - [MyAgents](https://github.com/hAcKlyc/MyAgents) ![Stars](https://img.shields.io/github/stars/hAcKlyc/MyAgents?style=flat&label=%E2%98%85&color=555) - Desktop workbench for running several AI agents, with separate workspaces and scheduled tasks. For macOS 13 or later.
 - [Orkas](https://github.com/Orkas-AI/Orkas) ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas?style=flat&label=%E2%98%85&color=555) - Local-first desktop AI workforce coordinated by a Commander through one chat.
