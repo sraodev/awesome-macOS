@@ -100,9 +100,11 @@
 
 ## System and Maintenance
 
+- [DiskFrend](https://diskfrend.xyz/) - Closed source. Maps disk usage and helps find large files and duplicates, moving removed items to the Trash. Requires macOS 14 or later. Free, or $9 once for Pro.
 - [IconCraft](https://github.com/gshipman223/IconCraft) ![Stars](https://img.shields.io/github/stars/gshipman223/IconCraft?style=flat&label=%E2%98%85&color=555) - Customizes app names and icons, with backups and restore controls.
 - [mac-cleanup](https://github.com/mac-cleanup/mac-cleanup-py) ![Stars](https://img.shields.io/github/stars/mac-cleanup/mac-cleanup-py?style=flat&label=%E2%98%85&color=555) - Cleanup script for macOS with a dry-run mode.
 - [mac-tune](https://github.com/rodrigomcps/mac-tune) ![Stars](https://img.shields.io/github/stars/rodrigomcps/mac-tune?style=flat&label=%E2%98%85&color=555) - Checks MacBook storage, AI tool caches and battery drain, then compares free space in a local report.
+- [Mistu](https://mistuapp.com/) - Closed source. Menu bar app that monitors system status, analyzes disk usage, and helps remove unwanted software. Requires macOS 14 or later. Free to try, or a one-time unlock from $10.
 - [Mole](https://github.com/tw93/Mole) ![Stars](https://img.shields.io/github/stars/tw93/Mole?style=flat&label=%E2%98%85&color=555) - Command-line tool for cleanup, uninstalling apps, disk analysis and system monitoring. The separate Mac app is paid. For macOS 12 or later.
 
 ## Windows and Input
